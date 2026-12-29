@@ -25,6 +25,14 @@
     img { display: block; width: min(300px, 80vw); height: 300px; object-fit: contain; }
     h2 { margin: 0 0 16px; font-size: 28px; }
     figcaption { margin-top: 16px; font-weight: 600; }
+    /* En el teléfono: más chicos, para que entren los dos en pantalla */
+    @media (max-width: 700px) {
+      body { gap: 32px; padding: 16px; }
+      img { width: 180px; height: 180px; margin: 0 auto; }
+      h2 { margin-bottom: 12px; font-size: 24px; }
+      figcaption { margin-top: 12px; }
+      figure { width: 100%; }
+    }
   </style>
 </head>
 <body>
